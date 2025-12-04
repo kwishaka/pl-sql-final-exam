@@ -1,12 +1,14 @@
+
 # pl-sql-final-exam
 Patient Appointment Scheduling &amp; No-Show Tracker
 
 
 Name: Ukwishaka Sandrine
 ID: 27672
-Course: PL/SQL / Database Programming
 
-🚀 Project Overview
+Patient Appointment Scheduling &amp; No-Show Tracker
+
+
 
 The Patient Appointment Scheduling & No-Show Tracker is a PL/SQL automated system designed to help hospitals and clinics manage patient appointments efficiently.
 It automates:
@@ -25,8 +27,9 @@ Audit and logging
 
 The system demonstrates advanced use of PL/SQL, including packages, triggers, functions, procedures, collections, and analytical SQL queries.
 
-🧩 Core Features
-✔ Appointment Scheduling
+ .Core Features
+ 
+ Appointment Scheduling
 
 Validates patient and doctor records.
 
@@ -36,13 +39,13 @@ Checks doctor availability (no double-booking).
 
 Automatically sets status if not provided.
 
-✔ Appointment Reminders
+. Appointment Reminders
 
 A procedure scans upcoming appointments.
 
 Logs reminder messages for appointments happening tomorrow.
 
-✔ Automatic No-Show Detection
+.Automatic No-Show Detection
 
 Identifies appointments where:
 
@@ -54,7 +57,7 @@ Marks them as Missed
 
 Writes a log entry to appointment_logs.
 
-✔ Doctor Schedule Validation
+. Doctor Schedule Validation
 
 Triggers ensure:
 
@@ -66,7 +69,7 @@ No weekend appointments
 
 Working hours rules enforced (8 AM – 5 PM)
 
-✔ Reporting & Analytics (BI Dashboard)
+. Reporting & Analytics (BI Dashboard)
 
 Appointment status breakdown
 
