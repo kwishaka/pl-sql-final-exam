@@ -79,4 +79,9 @@ Doctor workload
 
 Daily/monthly trends
 
+
+
+<img width="2804" height="1924" alt="image" src="https://github.com/user-attachments/assets/d2653613-d768-415d-8d6d-e04900ef6c7f" />
+
+
 Views for patient history and doctor sched
